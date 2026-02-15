@@ -4,6 +4,7 @@ import { about } from "@/data/about"
 import { GeistSans } from "geist/font/sans"
 import { GeistMono } from "geist/font/mono"
 import { Analytics } from "@vercel/analytics/next"
+import { SpeedInsights } from "@vercel/speed-insights/next"
 import { Navbar } from "@/components/navbar"
 import ChatWidget from "@/components/chat/ChatWidget"
 import { Footer } from "@/components/footer"
@@ -56,6 +57,7 @@ export default function RootLayout({
           <Footer />
         </Suspense>
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   )
