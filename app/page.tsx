@@ -18,8 +18,6 @@ export default function HomePage() {
             Hi, I'm <span className="text-primary">{about.nickname}</span>
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-muted-foreground md:text-xl text-pretty">
-            {/* {Full Stack Developer passionate about creating exceptional digital experiences using modern technologies
-            and clean, efficient code.} */}
             {about["short-bio"]}
           </p>
         </div>
