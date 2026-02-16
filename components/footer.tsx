@@ -20,7 +20,7 @@ export function Footer() {
             <span className="sr-only">Email</span>
           </Link>
           <Link
-            href={about.github || 'https://www.github.com/badrianp'}
+            href={about.github || 'https://www.github.com/badriannp'}
             className="text-muted-foreground hover:text-foreground transition-colors"
           >
             <Github className="h-5 w-5" />
